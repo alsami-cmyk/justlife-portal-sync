@@ -7,6 +7,7 @@ name: Justlife portal sync
 # No key is stored here. The job asks GitHub for a short-lived ID token (audience "justlife-portal-sync") and sends it;
 # the dashboard checks GitHub's signature and accepts only tokens for this workflow file, in this repo, on main.
 # This repo is public, so the log shows counts only, never names.
+# GitHub may start scheduled runs a few minutes late when it's busy.
 on:
   schedule:
     - cron: "*/10 * * * *"
